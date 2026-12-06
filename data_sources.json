@@ -1,0 +1,68 @@
+{
+  "coco_heldout": {
+    "upstream": "https://huggingface.co/datasets/TIGER-Lab/M-BEIR",
+    "revision": "023f7cc5425e15e3c93f6146f7295c28eae767dc",
+    "queries": 6662,
+    "gallery_images": 5000,
+    "positive_pairs": 6662,
+    "panel_seed": 42,
+    "split": "splits/coco_heldout.csv",
+    "source_shards_sha256": {
+      "train-00000-of-00030.parquet": "441623a1cf556aca298e5ff0dcc8a91c39edf33a70f650dbd5326c10ef7e36f4",
+      "train-00001-of-00030.parquet": "ba5e553209c7153a7483181ca7e0bd0898f13173778480e2ec6ed26ef06f37df",
+      "train-00002-of-00030.parquet": "296e75231538cce6f31475e2ebbccdb946201845f6a92fc77c497e7b2da5a0b4",
+      "train-00003-of-00030.parquet": "22de9b69016cb18ef076edad8ce7a3b4552556ea1b3ec260b180c6eb14facb4c"
+    }
+  },
+  "fashion200k": {
+    "upstream": "https://huggingface.co/datasets/TIGER-Lab/M-BEIR",
+    "revision": "023f7cc5425e15e3c93f6146f7295c28eae767dc",
+    "queries": 1719,
+    "gallery_images": 201824,
+    "positive_pairs": 4847,
+    "inputs": {
+      "queries": {
+        "path": "query/test/mbeir_fashion200k_task0_test.jsonl",
+        "sha256": "5602bcea655e1a2fef3f9bf74b1a910e5f9d3f671c55b819688e7ff825f0da2a"
+      },
+      "gallery": {
+        "path": "cand_pool/local/mbeir_fashion200k_task0_cand_pool.jsonl",
+        "sha256": "78b47bc3107b0246b1140af53ac63490dab0946401d07be2dab9327b4f743a79"
+      },
+      "qrels": {
+        "path": "qrels/test/mbeir_fashion200k_task0_test_qrels.txt",
+        "sha256": "6f5c98b7b23607211fdd8e6a34b432f8bb4c288e1b8d5ce2ffd4e94c31dc6c05"
+      }
+    }
+  },
+  "visualnews": {
+    "upstream": "https://huggingface.co/datasets/TIGER-Lab/M-BEIR",
+    "revision": "023f7cc5425e15e3c93f6146f7295c28eae767dc",
+    "queries": 19995,
+    "gallery_images": 542246,
+    "positive_pairs": 20000,
+    "inputs": {
+      "queries": {
+        "path": "query/test/mbeir_visualnews_task0_test.jsonl",
+        "sha256": "70ef2cdcc6aaf1a6e798a15d695c0afff70bf49f9bf4b65117bff9642cc9b9fc"
+      },
+      "gallery": {
+        "path": "cand_pool/local/mbeir_visualnews_task0_cand_pool.jsonl",
+        "sha256": "a8efd9225b1798911acc1a0d98ec6d7595439608cfa275002a6cd4baec8f7092"
+      }
+    }
+  },
+  "rsicd_test": {
+    "upstream": "https://github.com/201528014227051/RSICD_optimal",
+    "revision": "fc33b4555e4baa4d2f05ff0449479c89da2eeac2",
+    "queries": 5465,
+    "gallery_images": 1093,
+    "positive_pairs": 5465,
+    "inputs": {
+      "annotations": {
+        "path": "dataset_rsicd.json",
+        "sha256": "5e342037d469d074711676bdb9c02b6942a624530b1959d24d2734e68af9cede"
+      }
+    }
+  }
+}
